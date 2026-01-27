@@ -26,7 +26,7 @@
     <img src="img/totk.jpg" alt="" width="150px">
     <img src="img/zelda.webp" alt="" width="150px">
     <hr>
-    <table border="1">
+    <table border="20">
         <thead>
             <th>codigo</th>
             <th>primer nombre</th>
@@ -133,7 +133,7 @@
             </tr>
             <TR>
                 <td>9</td>
-                <td>lavado + polichado</td>
+                <td>lavado+polichado</td>
                 <td><input type="checkbox"></td>
                 <td><input type="checkbox"></td>
                 <td><input type="checkbox"></td>                
@@ -145,10 +145,51 @@
                 <td><input type="checkbox"></td>
                 <td><input type="checkbox"></td>               
             </tr>
-
-
-
        </tbody>
     </table>
+    <hr>
+    <form action="">
+        <fieldset>
+            <legend>datos personales</legend>
+            <input type="text" placeholder="digita tu nombre">
+            <input type="text" placeholder="digita tu apellido">
+            <label for="nacimiento">fecha de nacimiento</label>
+            <input id="nacimiento" type="date">
+            <label for="edad">edad</label>
+            <input type="number" id="edad">
+        </fieldset>
+        <fieldset>
+            <legend>selecciona tu genero</legend>
+            <input type="radio" name="genero" id="hombre">
+            <label for="hombre">hombre</label>
+            <input type="radio" name="genero" id="mujer">
+            <label for="mujer">mujer</label>
+        </fieldset>
+        <fieldset>
+            <legend>selecciona tus pasatiempos</legend>
+            <input type="checkbox" id="bmx">
+            <label for="bmx">bmx</label>
+            <input type="checkbox" id="leer">
+            <label for="leer">leer</label>
+            <input type="checkbox" id="videojuegos">
+            <label for="videojuegos">videojuegos</label>
+            <input type="checkbox" id="jugarhermana">
+            <label for="jugarhermana">jugar con mi hermana</label>
+            <input type="checkbox" id="legos">
+            <label for="legos">jugar legos</label>
+            <input type="checkbox" id="dibujar">
+            <label for="dibujar">dibujar</label>
+        </fieldset>
+        <label for="">selecciona el lugar donde vives</label>
+        <select name="ciudades" id="">
+            <option value="medellin">medellin</option>
+            <option value="guarne">guarne</option>
+            <option value="rionegro" selected>rionegro</option>
+            <option value="quilla">barranquilla</option>
+            <option value="laceja">la ceja</option>
+            <option value="elretiro">el retiro</option>            
+        </select>
+        <input type="submit" value="guardar datos">
+    </form>
 </body>
 </html>
